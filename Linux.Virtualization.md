@@ -44,6 +44,8 @@ If virtualization is missing, check your system firmware/BIOS to ensure Intel VT
 
 # [Proxmox](https://www.proxmox.com/en/)  
 
+[Run Proxmox on your Raspberry Pi Gary Explains](https://www.youtube.com/watch?v=QqEj3rTZeeA&t=2s)  
+
 ---
 
 # Azure Virtual Desktop (AVD)
